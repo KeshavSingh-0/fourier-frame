@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+input/img1.png
+
+output/lineart.png
+output/smoothed_lineart.png
+
+app.html
